@@ -1,0 +1,119 @@
+{
+  "project_title": "Customer Retention & Churn Analysis",
+  "task": "Future Interns Data Science & Analytics Task 2",
+  "dataset_name": "RavenStack Synthetic SaaS Dataset",
+  "dataset_author_credit": "River @ Rivalytics",
+  "dataset_files": [
+    "ravenstack_accounts.csv",
+    "ravenstack_subscriptions.csv",
+    "ravenstack_feature_usage.csv",
+    "ravenstack_support_tickets.csv",
+    "ravenstack_churn_events.csv"
+  ],
+  "analysis_window": {
+    "start_date": "2023-01-01",
+    "end_date": "2024-12-31"
+  },
+  "metrics": {
+    "accounts": 500,
+    "snapshot_churned_accounts": 110,
+    "snapshot_churn_rate": 0.22,
+    "accounts_with_churn_history": 352,
+    "churn_history_rate": 0.704,
+    "churn_events": 600,
+    "reactivation_events": 61,
+    "reactivation_rate_events": 0.10166666666666667,
+    "subscriptions": 5000,
+    "subscription_churned": 486,
+    "subscription_churn_rate": 0.0972,
+    "active_subscriptions": 4514,
+    "mrr_at_risk_churned_subs": 1179139.0,
+    "total_mrr_observed": 11338747.0,
+    "avg_account_lifetime_months": 6.370565045992115,
+    "median_account_lifetime_months": 4.057161629434955,
+    "median_churned_account_time_to_churn_months": 2.6773981603153745,
+    "median_active_account_age_months": 10.003285151116952,
+    "avg_sub_duration_months": 5.2865177398160315,
+    "median_churned_sub_duration_months": 1.3797634691195795,
+    "month_with_highest_subscription_churn_rate": "2024-12",
+    "highest_monthly_subscription_churn_rate": 0.051152928703949115,
+    "top_churn_reason": "features",
+    "top_churn_reason_events": 114,
+    "month_12_avg_retention": 0.9087035513044291,
+    "month_3_avg_retention": 0.9724772499229279,
+    "event_referral_snapshot_churn_rate": 0.3020833333333333,
+    "partner_referral_snapshot_churn_rate": 0.14606741573033707,
+    "devtools_snapshot_churn_rate": 0.30973451327433627,
+    "trial_snapshot_churn_rate": 0.25773195876288657,
+    "non_trial_snapshot_churn_rate": 0.2109181141439206,
+    "downgraded_subscription_churn_rate": 0.11467889908256881,
+    "non_downgraded_subscription_churn_rate": 0.09640317858636553
+  },
+  "top_churn_reasons": [
+    {
+      "reason_code": "features",
+      "churn_events": 114,
+      "affected_accounts": 104,
+      "refunds_usd": 1905.8999999999999,
+      "reactivation_events": 13,
+      "event_share": 0.19
+    },
+    {
+      "reason_code": "budget",
+      "churn_events": 104,
+      "affected_accounts": 94,
+      "refunds_usd": 1247.54,
+      "reactivation_events": 12,
+      "event_share": 0.17333333333333334
+    },
+    {
+      "reason_code": "support",
+      "churn_events": 104,
+      "affected_accounts": 95,
+      "refunds_usd": 1219.64,
+      "reactivation_events": 6,
+      "event_share": 0.17333333333333334
+    },
+    {
+      "reason_code": "unknown",
+      "churn_events": 95,
+      "affected_accounts": 86,
+      "refunds_usd": 1742.39,
+      "reactivation_events": 9,
+      "event_share": 0.15833333333333333
+    },
+    {
+      "reason_code": "competitor",
+      "churn_events": 92,
+      "affected_accounts": 79,
+      "refunds_usd": 1203.53,
+      "reactivation_events": 12,
+      "event_share": 0.15333333333333332
+    },
+    {
+      "reason_code": "pricing",
+      "churn_events": 91,
+      "affected_accounts": 86,
+      "refunds_usd": 1333.25,
+      "reactivation_events": 9,
+      "event_share": 0.15166666666666667
+    }
+  ],
+  "main_insights": [
+    "Snapshot account churn is 22.0%, while 70.4% of accounts have at least one churn event history. This indicates multiple churn/reactivation or event-based churn behavior in the data.",
+    "Subscription churn is 9.7%, with churned subscriptions showing a short median duration of 1.4 months, suggesting that early lifecycle onboarding is a high-impact retention lever.",
+    "Feature-fit, budget, and support-related reasons are the largest churn-event categories, showing that retention is driven by product value, affordability, and customer experience.",
+    "Event-sourced accounts have the highest snapshot churn rate at 30.2%, while partner-sourced accounts have the lowest at 14.6%.",
+    "DevTools accounts show the highest snapshot churn rate by industry at 31.0%.",
+    "Downgraded subscriptions have a higher churn rate than non-downgraded subscriptions, making downgrades an important risk signal."
+  ],
+  "recommendations": [
+    "Build a 30-day onboarding and value-realization program for new customers to reduce early churn.",
+    "Create feature adoption playbooks for accounts with low feature breadth or weak engagement.",
+    "Launch save offers and pricing guidance for accounts showing budget or pricing churn signals.",
+    "Create a downgrade-risk workflow because downgraded subscriptions churn more often.",
+    "Audit event-sourced acquisition quality and improve expectations before conversion.",
+    "Prioritize DevTools segment retention through more targeted onboarding, documentation, and support content.",
+    "Monitor churn reasons monthly and create a retention command center dashboard for product, support, and growth teams."
+  ]
+}
